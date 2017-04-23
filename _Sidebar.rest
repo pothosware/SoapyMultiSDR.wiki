@@ -1,0 +1,113 @@
+* `Pothos Home`_
+* `Soapy Home`_
+
+.. _`Pothos Home`: https://github.com/pothosware/pothos/wiki
+.. _`Soapy Home`: https://github.com/pothosware/SoapySDR/wiki
+
+--------------------------------------------
+Resources
+--------------------------------------------
+
+* `FAQ`_
+* `Build guide`_
+* `Driver guide`_
+* `SoapySDR header files`_
+* `Doxygen documentation`_
+* `Python binding support`_
+* `Pothos SDR Tutorial`_
+
+.. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
+.. _`Build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
+.. _`Driver guide`: https://github.com/pothosware/SoapySDR/wiki/DriverGuide
+.. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
+.. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
+.. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+.. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
+
+-----------------------------------------------------------------
+Community
+-----------------------------------------------------------------
+
+* `Help and support`_
+* `Pothos users' group`_
+* `Twitter @pothosware`_
+* `IRC chat #pothos`_
+* `Contract services`_
+* `Developer blog`_
+* `Contributing`_
+
+.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
+.. _`Twitter @pothosware`: https://twitter.com/pothosware
+.. _`IRC chat #pothos`: https://kiwiirc.com/client/irc.freenode.net/#pothos
+.. _`Contract services`: http://pothosware.com/#services
+.. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
+
+-----------------------------------------------------------------
+Downloads
+-----------------------------------------------------------------
+
+* `Downloads`_
+* `Windows`_
+* `OSX`_
+* `Ubuntu`_
+* `OpenSUSE`_
+
+.. _`Downloads`: https://github.com/pothosware/pothos/wiki/Downloads
+.. _`Ubuntu`: https://github.com/pothosware/pothos/wiki/Ubuntu
+.. _`Windows`: https://github.com/pothosware/PothosSDR/wiki
+.. _`OSX`: https://github.com/pothosware/homebrew-pothos/wiki
+.. _`OpenSUSE`: https://build.opensuse.org/project/show/home:mnhauke:sdr
+
+--------------------------------------------
+Modules
+--------------------------------------------
+
+* `Example support`_
+* `Remote access`_
+* `Audio devices`_
+* `Osmo support`_
+* `NovenaRF support`_
+* `EVB7 support`_
+* `UHD support`_
+* `Blade RF support`_
+* `Hack RF support`_
+* `RTL-SDR support`_
+* `SDR Play support`_
+* `Red Pitaya support`_
+* `Lime Suite support`_
+* `Airspy support`_
+
+.. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+.. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
+.. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
+.. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
+.. _`NovenaRF support`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
+.. _`EVB7 support`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
+.. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
+.. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
+.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
+.. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
+.. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
+
+--------------------------------------------
+Platforms
+--------------------------------------------
+
+* `Pothos SDR`_
+* `Cubic SDR`_
+* `Rx Tools`_
+* `LuaRadio`_
+* `GNURadio blocks`_
+* `Osmocom blocks`_
+
+.. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Cubic SDR`: http://cubicsdr.com/
+.. _`Rx Tools`: https://github.com/rxseger/rx_tools
+.. _`LuaRadio`: http://luaradio.io/
+.. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
+.. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
