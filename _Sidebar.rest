@@ -58,7 +58,7 @@ Downloads
 .. _`Ubuntu`: https://github.com/pothosware/pothos/wiki/Ubuntu
 .. _`Windows`: https://github.com/pothosware/PothosSDR/wiki
 .. _`OSX`: https://github.com/pothosware/homebrew-pothos/wiki
-.. _`OpenSUSE`: https://build.opensuse.org/project/show/home:mnhauke:sdr
+.. _`OpenSUSE`: https://build.opensuse.org/project/show/hardware:sdr
 
 --------------------------------------------
 Modules
