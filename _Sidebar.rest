@@ -78,6 +78,7 @@ Modules
 * `Red Pitaya support`_
 * `Lime Suite support`_
 * `Airspy support`_
+* `PlutoSDR support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -93,6 +94,7 @@ Modules
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
+.. _`PlutoSDR support`: https://github.com/jocover/SoapyPlutoSDR
 
 --------------------------------------------
 Platforms
@@ -104,6 +106,7 @@ Platforms
 * `LuaRadio`_
 * `GNURadio blocks`_
 * `Osmocom blocks`_
+* `QSpectrumAnalyzer`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -111,3 +114,4 @@ Platforms
 .. _`LuaRadio`: http://luaradio.io/
 .. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
 .. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+.. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
