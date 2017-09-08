@@ -1,7 +1,7 @@
 * `Pothos Home`_
 * `Soapy Home`_
 
-.. _`Pothos Home`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos Home`: https://github.com/pothosware/PothosCore/wiki
 .. _`Soapy Home`: https://github.com/pothosware/SoapySDR/wiki
 
 --------------------------------------------
@@ -22,7 +22,7 @@ Resources
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
-.. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
+.. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
 
 -----------------------------------------------------------------
 Community
@@ -36,7 +36,7 @@ Community
 * `Developer blog`_
 * `Contributing`_
 
-.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
 .. _`Twitter @pothosware`: https://twitter.com/pothosware
 .. _`IRC chat #pothos`: https://kiwiirc.com/client/irc.freenode.net/#pothos
@@ -54,8 +54,8 @@ Downloads
 * `Ubuntu`_
 * `OpenSUSE`_
 
-.. _`Downloads`: https://github.com/pothosware/pothos/wiki/Downloads
-.. _`Ubuntu`: https://github.com/pothosware/pothos/wiki/Ubuntu
+.. _`Downloads`: https://github.com/pothosware/PothosCore/wiki/Downloads
+.. _`Ubuntu`: https://github.com/pothosware/PothosCore/wiki/Ubuntu
 .. _`Windows`: https://github.com/pothosware/PothosSDR/wiki
 .. _`OSX`: https://github.com/pothosware/homebrew-pothos/wiki
 .. _`OpenSUSE`: https://build.opensuse.org/project/show/hardware:sdr
@@ -108,7 +108,7 @@ Platforms
 * `Osmocom blocks`_
 * `QSpectrumAnalyzer`_
 
-.. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
 .. _`Rx Tools`: https://github.com/rxseger/rx_tools
 .. _`LuaRadio`: http://luaradio.io/
