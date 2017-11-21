@@ -66,6 +66,7 @@ Modules
 
 * `Example support`_
 * `Remote access`_
+* `Multi device`_
 * `Audio devices`_
 * `Osmo support`_
 * `NovenaRF support`_
@@ -82,6 +83,7 @@ Modules
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
+.. _`Multi device`: https://github.com/pothosware/SoapyMultiSDR/wiki
 .. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 .. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
 .. _`NovenaRF support`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
