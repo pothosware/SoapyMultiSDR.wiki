@@ -30,22 +30,23 @@ Although this may seem redundant for homogeneous devices. Example again using in
 ## Mapping transforms for API calls
 
 Once we have a MultiSDR device instance, we can make all of the regular SoapySDR API calls.
-But first, understand how named parameters and channels are transformed so that API calls can be mapped to a specific device and specific channels on that device.
+But first, understand how named parameters and channels are transformed so that API calls can be mapped to a specific device and to specific channels on that device.
 
 ### Channel index transforms
 
 Channel mappings are very strait forward. The indexes grow sequentially for each device, so that the first indexes map to device 0, and the next indexes to the next device and so on. The API call `getNumChannels()` is critical here because it tells the channel logic how many channels are on each device, and subsequently effects the indexing. Take for example a MultiSDR of two devices where getNumChannels() == 2. Then the indexing would operate as follows:
 
-* `setGain(dir, 0, 11.5)` is transformed internally to `device0->setGain(dir, 0, 11.5)` 
-* `setGain(dir, 1, 11.5)` is transformed internally to `device0->setGain(dir, 1, 11.5)` 
-* `setGain(dir, 2, 11.5)` is transformed internally to `device1->setGain(dir, 0, 11.5)` 
-* `setGain(dir, 3, 11.5)` is transformed internally to `device1->setGain(dir, 1, 11.5)` 
+* `setGain(dir, 0, dB)` is transformed internally to `device0->setGain(dir, 0, dB)` 
+* `setGain(dir, 1, dB)` is transformed internally to `device0->setGain(dir, 1, dB)` 
+* `setGain(dir, 2, dB)` is transformed internally to `device1->setGain(dir, 0, dB)` 
+* `setGain(dir, 3, dB)` is transformed internally to `device1->setGain(dir, 1, dB)` 
 
 ### Name parameter transforms
 
-Global API calls with string named parameters (like readSensor) don't have a specific channel space which can be segmented for the multi-device, we must modify the names. Therefore, the calls use the same index formatting once again to map parameters to a specific device. So if each underlying device had a sensor named `foo`, then the names presented as the multi device would be `foo[0]` and `foo[1]`.
+Global API calls with string named parameters (like readSensor) don't have a specific channel space which can be segmented for the multi-device, we must modify the string name itself. Therefore, the calls use the same index formatting once again to map parameters to a specific device.
+For example, if each underlying device had a sensor named `foo`, then the names presented as the multi device would be `foo[0]` and `foo[1]`:
 
-- Example: `readSensor("foo[0]")` is transformed internally to `device0->readSensor("foo")` 
+- `readSensor("foo[0]")` is transformed internally to `device0->readSensor("foo")` 
 
 ## Inception with SoapyRemote
 
