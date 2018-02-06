@@ -79,6 +79,7 @@ Modules
 * `Red Pitaya support`_
 * `Lime Suite support`_
 * `Airspy support`_
+* `Airspy HF+ support`_
 * `PlutoSDR support`_
 * `Iris support`_
 
@@ -97,6 +98,7 @@ Modules
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
+.. _`Airspy HF+ support`: https://github.com/pothosware/SoapyAirspyHF/wiki
 .. _`PlutoSDR support`: https://github.com/jocover/SoapyPlutoSDR
 .. _`Iris support`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
 
