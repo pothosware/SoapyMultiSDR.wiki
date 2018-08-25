@@ -99,7 +99,7 @@ Modules
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
 .. _`Airspy HF+ support`: https://github.com/pothosware/SoapyAirspyHF/wiki
-.. _`PlutoSDR support`: https://github.com/jocover/SoapyPlutoSDR
+.. _`PlutoSDR support`: https://github.com/pothosware/SoapyPlutoSDR/wiki
 .. _`Iris support`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
 
 --------------------------------------------
