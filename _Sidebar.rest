@@ -82,6 +82,7 @@ Modules
 * `Airspy HF+ support`_
 * `PlutoSDR support`_
 * `Iris support`_
+* `Funcube Dongle Pro+`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -101,6 +102,7 @@ Modules
 .. _`Airspy HF+ support`: https://github.com/pothosware/SoapyAirspyHF/wiki
 .. _`PlutoSDR support`: https://github.com/pothosware/SoapyPlutoSDR/wiki
 .. _`Iris support`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
+.. _`Funcube Dongle Pro+`: https://github.com/pothosware/SoapyFCDPP/wiki
 
 --------------------------------------------
 Platforms
