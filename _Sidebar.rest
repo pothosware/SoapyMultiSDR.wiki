@@ -35,6 +35,7 @@ Community
 * `Contract services`_
 * `Developer blog`_
 * `Contributing`_
+* `Donate`_
 
 .. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
@@ -43,6 +44,7 @@ Community
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
+.. _`Donate`: http://pothosware.com/#donate
 
 -----------------------------------------------------------------
 Downloads
@@ -81,7 +83,7 @@ Modules
 * `Airspy support`_
 * `Airspy HF+ support`_
 * `PlutoSDR support`_
-* `Iris support`_
+* `Skylark Iris module`_
 * `Funcube Dongle Pro+`_
 * `IC-R8600 Receiver`_
 
@@ -102,7 +104,7 @@ Modules
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
 .. _`Airspy HF+ support`: https://github.com/pothosware/SoapyAirspyHF/wiki
 .. _`PlutoSDR support`: https://github.com/pothosware/SoapyPlutoSDR/wiki
-.. _`Iris support`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
+.. _`Skylark Iris module`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
 .. _`Funcube Dongle Pro+`: https://github.com/pothosware/SoapyFCDPP/wiki
 .. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
 
@@ -117,6 +119,9 @@ Platforms
 * `GNURadio blocks`_
 * `Osmocom blocks`_
 * `QSpectrumAnalyzer`_
+* `RTL433 project`_
+* `Welle.io DAB/DAB+`_
+* `SDRangel analyzer`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -125,3 +130,6 @@ Platforms
 .. _`GNURadio blocks`: https://gitlab.com/librespacefoundation/gr-soapy
 .. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
+.. _`RTL433 project`: https://github.com/merbanan/rtl_433
+.. _`Welle.io DAB/DAB+`: https://www.welle.io/
+.. _`SDRangel analyzer`: https://github.com/f4exb/sdrangel
