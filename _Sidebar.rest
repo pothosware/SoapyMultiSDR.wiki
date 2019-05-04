@@ -14,6 +14,7 @@ Resources
 * `SoapySDR header files`_
 * `Doxygen documentation`_
 * `Python binding support`_
+* `GO binding support`_
 * `Pothos SDR Tutorial`_
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
@@ -22,6 +23,7 @@ Resources
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+.. _`GO binding support`: https://github.com/pothosware/go-soapy-sdr/wiki
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
 
 -----------------------------------------------------------------
@@ -86,6 +88,7 @@ Modules
 * `Skylark Iris module`_
 * `Funcube Dongle Pro+`_
 * `IC-R8600 Receiver`_
+* `Epiq Sidekiq`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -107,6 +110,7 @@ Modules
 .. _`Skylark Iris module`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
 .. _`Funcube Dongle Pro+`: https://github.com/pothosware/SoapyFCDPP/wiki
 .. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
+.. _`Epiq Sidekiq`: https://github.com/pothosware/SoapySidekiq
 
 --------------------------------------------
 Platforms
@@ -122,6 +126,11 @@ Platforms
 * `RTL433 project`_
 * `Welle.io DAB/DAB+`_
 * `SDRangel analyzer`_
+* `RTLSDR-Airband`_
+* `HABDEC RTTY decoder`_
+* `LinHPSDR receiver`_
+* `HackTV transmitter`_
+* `ODR-DabMod`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -133,3 +142,8 @@ Platforms
 .. _`RTL433 project`: https://github.com/merbanan/rtl_433
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
 .. _`SDRangel analyzer`: https://github.com/f4exb/sdrangel
+.. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
+.. _`HABDEC RTTY decoder`: https://github.com/ogre/habdec
+.. _`LinHPSDR receiver`: https://github.com/g0orx/linhpsdr
+.. _`HackTV transmitter`: https://github.com/fsphil/hacktv
+.. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
