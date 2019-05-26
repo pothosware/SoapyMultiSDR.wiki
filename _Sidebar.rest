@@ -89,6 +89,7 @@ Modules
 * `Funcube Dongle Pro+`_
 * `IC-R8600 Receiver`_
 * `Epiq Sidekiq`_
+* `NetSDR support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -111,6 +112,7 @@ Modules
 .. _`Funcube Dongle Pro+`: https://github.com/pothosware/SoapyFCDPP/wiki
 .. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
 .. _`Epiq Sidekiq`: https://github.com/pothosware/SoapySidekiq
+.. _`NetSDR support`: https://github.com/pothosware/SoapyNetSDR/wiki
 
 --------------------------------------------
 Platforms
