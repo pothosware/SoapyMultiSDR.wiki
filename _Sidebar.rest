@@ -15,6 +15,7 @@ Resources
 * `Doxygen documentation`_
 * `Python binding support`_
 * `GO binding support`_
+* `Rust binding support`_
 * `Pothos SDR Tutorial`_
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
@@ -24,6 +25,7 @@ Resources
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`GO binding support`: https://github.com/pothosware/go-soapy-sdr/wiki
+.. _`Rust binding support`: https://github.com/kevinmehall/rust-soapysdr
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
 
 -----------------------------------------------------------------
@@ -71,6 +73,7 @@ Modules
 * `Example support`_
 * `Remote access`_
 * `Multi device`_
+* `SIMD converters`_
 * `Audio devices`_
 * `Osmo support`_
 * `NovenaRF support`_
@@ -94,6 +97,7 @@ Modules
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
 .. _`Multi device`: https://github.com/pothosware/SoapyMultiSDR/wiki
+.. _`SIMD converters`: https://github.com/pothosware/SoapyVOLKConverters/wiki
 .. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 .. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
 .. _`NovenaRF support`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
@@ -133,6 +137,10 @@ Platforms
 * `LinHPSDR receiver`_
 * `HackTV transmitter`_
 * `ODR-DabMod`_
+* `QUISK SDR`_
+* `SigDigger`_
+* `Suscan`_
+* `SdrGlut`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -149,3 +157,7 @@ Platforms
 .. _`LinHPSDR receiver`: https://github.com/g0orx/linhpsdr
 .. _`HackTV transmitter`: https://github.com/fsphil/hacktv
 .. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
+.. _`QUISK SDR`: http://james.ahlstrom.name/quisk/
+.. _`SigDigger`: https://github.com/BatchDrake/SigDigger
+.. _`Suscan`: https://github.com/BatchDrake/Suscan
+.. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
