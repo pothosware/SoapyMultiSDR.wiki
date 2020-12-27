@@ -83,6 +83,7 @@ Modules
 * `Hack RF support`_
 * `RTL-SDR support`_
 * `SDR Play support`_
+* `Radioberry support`_
 * `Red Pitaya support`_
 * `Lime Suite support`_
 * `Airspy support`_
@@ -93,6 +94,7 @@ Modules
 * `IC-R8600 Receiver`_
 * `Epiq Sidekiq`_
 * `NetSDR support`_
+* `XTRX support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -105,8 +107,9 @@ Modules
 .. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
 .. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`Radioberry support`: https://github.com/pothosware/SoapySDR/wiki/Soapy-SDR-plugin-for-Radioberry
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
-.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`SDR Play support`: https://github.com/SDRplay/SoapySDRPlay
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
@@ -117,6 +120,7 @@ Modules
 .. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
 .. _`Epiq Sidekiq`: https://github.com/pothosware/SoapySidekiq
 .. _`NetSDR support`: https://github.com/pothosware/SoapyNetSDR/wiki
+.. _`XTRX support`: https://github.com/xtrx-sdr/libxtrx
 
 --------------------------------------------
 Platforms
@@ -141,6 +145,8 @@ Platforms
 * `SigDigger`_
 * `Suscan`_
 * `SdrGlut`_
+* `QRadioLink`_
+* `OpenWebRX`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -161,3 +167,5 @@ Platforms
 .. _`SigDigger`: https://github.com/BatchDrake/SigDigger
 .. _`Suscan`: https://github.com/BatchDrake/Suscan
 .. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
+.. _`QRadioLink`: https://github.com/qradiolink/qradiolink
+.. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
