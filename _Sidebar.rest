@@ -36,6 +36,7 @@ Community
 * `Pothos users' group`_
 * `Twitter @pothosware`_
 * `IRC chat #pothos`_
+* `Slack workspace`_
 * `Contract services`_
 * `Developer blog`_
 * `Contributing`_
@@ -44,7 +45,8 @@ Community
 .. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
 .. _`Twitter @pothosware`: https://twitter.com/pothosware
-.. _`IRC chat #pothos`: https://kiwiirc.com/client/irc.freenode.net/#pothos
+.. _`IRC chat #pothos`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-irc-channel
+.. _`Slack workspace`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-slack-workspace
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
@@ -73,6 +75,7 @@ Modules
 * `Example support`_
 * `Remote access`_
 * `Multi device`_
+* `Device sharing`_
 * `SIMD converters`_
 * `Audio devices`_
 * `Osmo support`_
@@ -99,6 +102,7 @@ Modules
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
 .. _`Multi device`: https://github.com/pothosware/SoapyMultiSDR/wiki
+.. _`Device sharing`: https://github.com/petrinm/SoapyShared
 .. _`SIMD converters`: https://github.com/pothosware/SoapyVOLKConverters/wiki
 .. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 .. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
@@ -109,7 +113,7 @@ Modules
 .. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`Radioberry support`: https://github.com/pothosware/SoapySDR/wiki/Soapy-SDR-plugin-for-Radioberry
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
-.. _`SDR Play support`: https://github.com/SDRplay/SoapySDRPlay
+.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay3/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
