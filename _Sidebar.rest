@@ -16,6 +16,7 @@ Resources
 * `Python binding support`_
 * `GO binding support`_
 * `Rust binding support`_
+* `Julia binding support`_
 * `Pothos SDR Tutorial`_
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
@@ -26,6 +27,7 @@ Resources
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`GO binding support`: https://github.com/pothosware/go-soapy-sdr/wiki
 .. _`Rust binding support`: https://github.com/kevinmehall/rust-soapysdr
+.. _`Julia binding support`: https://github.com/JuliaTelecom/SoapySDR.jl
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
 
 -----------------------------------------------------------------
