@@ -103,6 +103,7 @@ Modules
 * `NetSDR support`_
 * `XTRX support`_
 * `RTL TCP support`_
+* `SpyServer support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -131,6 +132,7 @@ Modules
 .. _`NetSDR support`: https://github.com/pothosware/SoapyNetSDR/wiki
 .. _`XTRX support`: https://github.com/xtrx-sdr/libxtrx
 .. _`RTL TCP support`: https://github.com/pothosware/SoapyRTLTCP
+.. _`SpyServer support`: https://github.com/pothosware/SoapySpyServer/wiki
 
 --------------------------------------------
 Platforms
