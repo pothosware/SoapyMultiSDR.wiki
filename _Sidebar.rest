@@ -162,7 +162,7 @@ Platforms
 * `QRadioLink`_
 * `OpenWebRX`_
 * `SDR++`_
-* `FutureSDR`_
+* `Seify`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -186,4 +186,4 @@ Platforms
 .. _`QRadioLink`: https://github.com/qradiolink/qradiolink
 .. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
 .. _`SDR++`: https://github.com/AlexandreRouma/SDRPlusPlus
-.. _`FutureSDR`: https://github.com/FutureSDR/FutureSDR
+.. _`Seify`: https://github.com/FutureSDR/seify
